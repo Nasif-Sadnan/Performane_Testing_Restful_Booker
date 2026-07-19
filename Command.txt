@@ -1,0 +1,21 @@
+
+Thread-1000
+jmeter -n -t Restfull_Booker_T1000.jmx -l report\Restfull_Booker_T1000.jtl
+jmeter -g report\Restfull_Booker_T1000.jtl -o report\Restfull_Booker_T1000.html
+
+Thread-2000
+jmeter -n -t Restfull_Booker_T2000.jmx -l report\Restfull_Booker_T2000.jtl
+jmeter -g report\Restfull_Booker_T2000.jtl -o report\Restfull_Booker_T2000.html
+
+Thread-3000
+jmeter -n -t Restfull_Booker_T3000.jmx -l report\Restfull_Booker_T3000.jtl
+jmeter -g report\Restfull_Booker_T3000.jtl -o report\Restfull_Booker_T3000.html
+
+Thread-4000
+jmeter -n -t Restfull_Booker_T4000.jmx -l report\Restfull_Booker_T4000.jtl
+jmeter -g report\Restfull_Booker_T4000.jtl -o report\Restfull_Booker_T4000.html
+
+Thread-5000
+jmeter -n -t Restfull_Booker_T5000.jmx -l report\Restfull_Booker_T5000.jtl
+jmeter -g report\Restfull_Booker_T5000.jtl -o report\Restfull_Booker_T5000.html
+ 
